@@ -1,35 +1,51 @@
-[![MasterHead](https://camo.githubusercontent.com/9a9ff47e57169b409e3063ac067411713af2d87c192699e86b8d68d0c14e3354/68747470733a2f2f6d69726f2e6d656469756d2e636f6d2f70726f78792f312a4f463078454d6b5742762d36397a766d4e73365244512e676966)](https://pallaveekumari.github.io/)
+<h1 align="center">Hi, I'm Pallavee Kumari 👋</h1>
+<h3 align="center">Software Engineer (SDE II) · Backend & Full Stack</h3>
 
-
-
-<h1 align="center">Hi 👋, I'm Pallavee Kumari</h1>
-<h3 align="center">A passionate full stack web developer from India</h3>
-<img align="right" alt="coding" width="400" src="https://www.sarvika.com/wp-content/uploads/2021/03/Backend-Developer-Python-GIF-Dribble.gif" />
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=pallaveekumari&label=Profile%20views&color=0e75b6&style=flat" alt="pallaveekumari" /> </p>
-
-- 🌱 I’m a **MERN** developer.
-
-- 💬 Ask me about **React , Redux , Express , MongoDB , NodeJS , JavaScript , NextJS, HTML , CSS  , MySql , Go , DataDog , Grafana , Prometheus , Angular**
-
-- 📄 Know about my experiences [(https://drive.google.com/file/d/1vAXwm1b65d_NxJrf6eyc4ifIh3abaodi/view?usp=sharing)]
-
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/pallavee-kumari-493338230" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="pallavee-kumari-493338230" height="30" width="40" /></a>
-<a href="https://codesandbox.com/pallaveekumari" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/codesandbox.svg" alt="pallaveekumari" height="30" width="40" /></a>
-<a href="https://medium.com/@pallaveeratnakar1714" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@pallaveeratnakar1714" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://pallaveekumari.github.io"><img src="https://img.shields.io/badge/Portfolio-pallaveekumari.github.io-c6ff3d?style=for-the-badge&labelColor=06070b" alt="Portfolio"></a>
+  <a href="https://www.linkedin.com/in/pallavee-kumari-493338230/"><img src="https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn"></a>
+  <a href="mailto:pallaveeratnakar1714@gmail.com"><img src="https://img.shields.io/badge/Email-Say%20hi-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"></a>
 </p>
 
-<h3 align="left">Languages and Tools:</h3>
-<p align="center"> <a href="https://babeljs.io/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/babeljs/babeljs-icon.svg" alt="babel" width="40" height="40"/> </a> <a href="https://getbootstrap.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain-wordmark.svg" alt="bootstrap" width="40" height="40"/> </a> <a href="https://www.w3schools.com/css/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original-wordmark.svg" alt="css3" width="40" height="40"/> </a> <a href="https://www.cypress.io" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/simple-icons/simple-icons/6e46ec1fc23b60c8fd0d2f2ff46db82e16dbd75f/icons/cypress.svg" alt="cypress" width="40" height="40"/> </a> <a href="https://expressjs.com" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original-wordmark.svg" alt="express" width="40" height="40"/> </a> <a href="https://git-scm.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="git" width="40" height="40"/> </a> <a href="https://heroku.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/heroku/heroku-icon.svg" alt="heroku" width="40" height="40"/> </a> <a href="https://www.w3.org/html/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original-wordmark.svg" alt="html5" width="40" height="40"/> </a> <a href="https://developer.mozilla.org/en-US/docs/Web/JavaScript" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" alt="javascript" width="40" height="40"/> </a> <a href="https://jestjs.io" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/jestjsio/jestjsio-icon.svg" alt="jest" width="40" height="40"/> </a> <a href="https://www.mongodb.com/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original-wordmark.svg" alt="mongodb" width="40" height="40"/> </a> <a href="https://nodejs.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original-wordmark.svg" alt="nodejs" width="40" height="40"/> </a> <a href="https://postman.com" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/getpostman/getpostman-icon.svg" alt="postman" width="40" height="40"/> </a> <a href="https://reactjs.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original-wordmark.svg" alt="react" width="40" height="40"/> </a> <a href="https://redux.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redux/redux-original.svg" alt="redux" width="40" height="40"/> </a> <a href="https://www.typescriptlang.org/" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" alt="typescript" width="40" height="40"/> </a> <a href="https://webpack.js.org" target="_blank" rel="noreferrer"> <img src="https://raw.githubusercontent.com/devicons/devicon/d00d0969292a6569d45b06d3f350f463a0107b0d/icons/webpack/webpack-original-wordmark.svg" alt="webpack" width="40" height="40"/> </a> <a href="https://go.dev/" target="_blank" rel="noreferrer"> 
-</a> <a href="https://www.mysql.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/mysql/mysql-ar21.svg" alt="webpack" width="40" height="40"/> </a>
-  <a href="https://grafana.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/grafana/grafana-ar21.svg" alt="webpack" width="40" height="40"/> </a>
-  <a href="https://www.datadoghq.com/" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/datadoghq/datadoghq-ar21.svg" alt="webpack" width="40" height="40"/> </a>
-  <a href="" target="_blank" rel="noreferrer"> <img src="https://www.vectorlogo.zone/logos/prometheusio/prometheusio-ar21.svg" alt="webpack" width="40" height="40"/> </a></p>
+---
 
-<p align="center" ><img align="left" src="https://github-readme-stats.vercel.app/api/top-langs?username=pallaveekumari&show_icons=true&locale=en&layout=compact" alt="pallaveekumari" /></p>
+I build the **whole system**, from the database table to the button the user taps.
+Right now I'm an SDE II at **YourDOST**, an enterprise mental-health and wellness platform, where I work across:
 
-<p align="center" >&nbsp;<img align="center" src="https://github-readme-stats.vercel.app/api?username=pallaveekumari&show_icons=true&locale=en" alt="pallaveekumari" /></p>
+- ⚙️ **Backend:** Java Spring Boot, MySQL, Flyway migrations, caching, JUnit
+- 🌐 **Web:** Next.js, React, Angular
+- 📱 **Mobile:** Flutter, Firebase
 
-<p align="center" ><img align="center" src="https://github-readme-streak-stats.herokuapp.com/?user=pallaveekumari&" alt="pallaveekumari" /></p>
+### ✨ Things I've shipped
+
+| Feature | What it does | Stack |
+|---|---|---|
+| **Magic Link Login** | Password-free login with signed JWT links that expire and can be single-use | Spring Boot · JWT · MySQL · Next.js |
+| **AI Session Summary** | AI-written session summaries, integrated across 5 apps | Spring Boot · Next.js · Angular · Flutter |
+| **Counselor's Arena** | Flutter app counselors use for audio, video and in-person sessions (main developer) | Flutter · Firebase |
+| **Post-Session Feedback** | Rating right after an online session, with email follow-ups | Spring Boot · Cron jobs · MySQL |
+| **Fitness Apps & User Menu API** | Fitness app connections for step challenges; menus per company and device | Spring Boot · Flyway · Caching |
+| **Book Me & Dashboards** | In-person booking with OTP, user dashboard, meeting-notes emails, admin charts | Next.js · React · Chart.js |
+
+👉 Full case studies on my **[portfolio](https://pallaveekumari.github.io)**. Company code is private, so the details are there.
+
+### 🧰 Tech I use
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![Spring Boot](https://img.shields.io/badge/Spring%20Boot-6DB33F?style=flat-square&logo=springboot&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white)
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Firebase](https://img.shields.io/badge/Firebase-FFCA28?style=flat-square&logo=firebase&logoColor=black)
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+
+### 🛤️ Journey
+
+**YourDOST** (SDE II, 2025 → now) · **Trydan** (SDE I, MERN platform) · **Razorpay** (SDE intern, SSL & monitoring) · Freelance (web + Flutter apps)
+
+📚 Currently: MCA at Jain University, and learning AWS and building apps with LLMs.
